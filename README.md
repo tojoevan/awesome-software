@@ -119,7 +119,7 @@
 
 | 扩展 | 版本 | 平台 | 说明 | 获取 |
 |---|---|---|---|---|
-| **BrowserSkill** | 0.7.1 | Chrome / Edge（Chromium，Manifest V3） | 让 AI agent 在**独立 Agent 窗口**里使用你已登录的浏览器，不打断当前工作；由 `bsk` CLI 驱动 | 本仓库 [Releases](../../releases) 附件 `BrowserSkill-0.7.1.crx` |
+| **BrowserSkill** | 0.7.1 | Chrome / Edge（Chromium，Manifest V3） | 让 AI agent 在**独立 Agent 窗口**里使用你已登录的浏览器，不打断当前工作；由 `bsk` CLI 驱动 | 本仓库 [Releases](../../releases) 附件 `BrowserSkill.0.7.1.crx` |
 
 > ⚠️ BrowserSkill 为本仓库本地归档（非商店分发），权限较宽（`debugger`、`<all_urls>` 等）；安装需在 `chrome://extensions` 打开开发者模式后拖入该 `.crx`。
 
@@ -128,7 +128,7 @@
 | 文件 | 版本 | 平台 | 来源 | 大小 | SHA-256 |
 |---|---|---|---|---|---|
 | Releases 附件 `Firefox-Setup-162.0.1.exe` | Firefox 162.0.1 | Win 64 位 / zh-CN | Mozilla 官方 CDN（`download.mozilla.org` 最新版跳转） | 97.5 MB | `66e1f620d479ee041eb9a2e5764695fb0a091abe513109dcc0d208a8b8d98bb2` |
-| Releases 附件 `BrowserSkill-0.7.1.crx` | BrowserSkill 0.7.1 | Chromium MV3 | 本地归档（manifest 声明：AI agent 浏览器扩展，`bsk` CLI） | 1.3 MB | `09d4d291ffa826a82a6786cdaf693e7ca6e25c87d9db73e96875bd8ee08f8d59` |
+| Releases 附件 `BrowserSkill.0.7.1.crx` | BrowserSkill 0.7.1 | Chromium MV3 | 本地归档（manifest 声明：AI agent 浏览器扩展，`bsk` CLI） | 1.3 MB | `09d4d291ffa826a82a6786cdaf693e7ca6e25c87d9db73e96875bd8ee08f8d59` |
 
 > 附件仅做离线归档便利，优先从官网获取最新版。
 > Firefox 为开放源代码软件（MPL-2.0），其商标归 Mozilla 基金会所有，本仓库仅做原样分发。
